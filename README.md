@@ -1,4 +1,4 @@
 # project-1
 This is my first repository
 <br>
-Author Ganesh gawade
+Author Ganesh gawade (ganesh)
